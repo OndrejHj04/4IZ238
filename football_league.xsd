@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema" 
+  xmlns="http://hajo01.cz/czech-football-league" 
+  xmlns:cfl="http://hajo01.cz/czech-football-league"
+  targetNamespace="http://hajo01.cz/czech-football-league" 
+  elementFormDefault="qualified"> 
+
+    <xs:simpleType name="seasonType">
+      <xs:restriction base="xs:string">
+        <xs:pattern value="\d{4}/\d{4}"/>
+      </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="srcType">
+      <xs:restriction base="xs:string">
+        <xs:pattern value="logos/[a-zA-Z0-9_-]+\.(png|jpg)"/>
+      </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="houseNumberType">
+      <xs:restriction base="xs:string">
+        <xs:pattern value="\d+(/\d+)?"/>
+      </xs:restriction>
+    </xs:simpleType>
+
+    <xs:simpleType name="postalCodeType">
+      <xs:restriction base="xs:string">
+        <xs:pattern value="\d{3} \d{2}"/>
+      </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:complexType name="addressType">
+      <xs:sequence>
+        <xs:element name="street" type="xs:string"/>
+        <xs:element name="house_number" type="houseNumberType" minOccurs="0"/>
+        <xs:element name="postal_code" type="postalCodeType"/>
+      </xs:sequence>
+    </xs:complexType>
+    
+    <xs:complexType name="stadiumType">
+      <xs:sequence>
+        <xs:element name="name" type="xs:string"/>
+        <xs:element name="capacity" type="xs:positiveInteger"/>
+        <xs:element name="address" type="addressType"/>
+      </xs:sequence>
+    </xs:complexType>
+    
+    <xs:complexType name="captainType">
+      <xs:attribute name="pid" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+    
+    <xs:simpleType name="jerseyNumberType">
+      <xs:restriction base="xs:positiveInteger">
+        <xs:minInclusive value="1"/>
+        <xs:maxInclusive value="99"/>
+      </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="positionType">
+       <xs:restriction base="xs:string">
+         <xs:enumeration value="brankář"/>
+         <xs:enumeration value="obránce"/>
+         <xs:enumeration value="záložník"/>
+         <xs:enumeration value="útočník"/>
+       </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:simpleType name="footType">
+      <xs:restriction base="xs:string">
+       <xs:enumeration value="pravá"/>
+       <xs:enumeration value="levá"/>
+       <xs:enumeration value="obě"/>
+      </xs:restriction>
+    </xs:simpleType>
+    
+    <xs:complexType name="playerType">
+      <xs:sequence>
+        <xs:element name="first_name" type="xs:string"/>
+        <xs:element name="last_name" type="xs:string"/>
+        <xs:element name="date_of_birth" type="xs:date"/>
+        <xs:element name="nationality" type="xs:string"/>
+        <xs:element name="jersey_number" type="jerseyNumberType"/>
+        <xs:element name="position" type="positionType"/>
+        <xs:element name="foot" type="footType"/>
+        <xs:element name="matches_count" type="xs:nonNegativeInteger"/>
+      </xs:sequence>
+      <xs:attribute name="pid" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+    
+    <xs:complexType name="playersType">
+      <xs:sequence>
+        <xs:element name="player" type="playerType" maxOccurs="unbounded"/>
+      </xs:sequence>
+    </xs:complexType>
+    
+    <xs:complexType name="teamType">
+      <xs:sequence>
+        <xs:element name="name" type="xs:string"/>
+        <xs:element name="logo" type="srcType"/>
+        <xs:element name="city" type="xs:string"/>
+        <xs:element name="stadium" type="stadiumType"/>
+        <xs:element name="founded" type="xs:gYear"/>
+        <xs:element name="coach" type="xs:string"/>
+        <xs:element name="captain" type="captainType"/>
+        <xs:element name="players" type="playersType"/>
+      </xs:sequence>
+      <xs:attribute name="tid" type="xs:positiveInteger" use="required"/>
+    </xs:complexType>
+    
+    
+    <xs:complexType name="leagueType">
+      <xs:sequence>
+        <xs:element name="season" type="seasonType"/>
+        <xs:element name="team" type="teamType" maxOccurs="unbounded" />   
+      </xs:sequence>
+    </xs:complexType>
+
+    <xs:element name="league" type="leagueType">
+        <xs:key name="teamKey">
+            <xs:selector xpath="cfl:team"/>
+            <xs:field xpath="@tid"/>
+        </xs:key>
+        
+        <xs:key name="playerKey">
+            <xs:selector xpath="cfl:team/cfl:players/cfl:player"/>
+            <xs:field xpath="@pid"/>
+        </xs:key>
+    </xs:element>
+
+</xs:schema>

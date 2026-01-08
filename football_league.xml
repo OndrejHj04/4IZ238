@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="football_league.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<league xmlns="http://hajo01.cz/czech-football-league" 
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" 
+    xsi:schemaLocation="http://hajo01.cz/czech-football-league football_league.xsd">
+    <season>2024/2025</season>
+    <team tid="1">
+        <name>AC Sparta Praha</name>
+        <logo>logos/sparta.png</logo>
+        <city>Praha</city>
+        <stadium>
+            <name>Epet Arena</name>
+            <capacity>19370</capacity>
+            <address>
+                <street>Milady Horákové</street>
+                <house_number>1066/98</house_number>
+                <postal_code>170 00</postal_code>
+            </address>
+        </stadium>
+        <founded>1893</founded>
+        <coach>Lars Friis</coach>
+        <captain pid="1"/>
+        <players>
+            <player pid="1">
+                <first_name>Filip</first_name>
+                <last_name>Panák</last_name>
+                <date_of_birth>1996-06-03</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>3</jersey_number>
+                <position>obránce</position>
+                <foot>pravá</foot>
+                <matches_count>101</matches_count>
+            </player>
+            <player pid="2">
+                <first_name>Lukáš</first_name>
+                <last_name>Haraslín</last_name>
+                <date_of_birth>1996-05-26</date_of_birth>
+                <nationality>Slovensko</nationality>
+                <jersey_number>7</jersey_number>
+                <position>záložník</position>
+                <foot>pravá</foot>
+                <matches_count>94</matches_count>
+            </player>
+            <player pid="3">
+                <first_name>Peter</first_name>
+                <last_name>Vindahl</last_name>
+                <date_of_birth>1998-02-16</date_of_birth>
+                <nationality>Dánsko</nationality>
+                <jersey_number>1</jersey_number>
+                <position>brankář</position>
+                <foot>levá</foot>
+                <matches_count>91</matches_count>
+            </player>
+        </players>
+    </team>
+    <team tid="2">
+        <name>SK Slavia Praha</name>
+        <logo>logos/slavia.png</logo>
+        <city>Praha</city>
+        <stadium>
+            <name>Fortuna Arena</name>
+            <capacity>19370</capacity>
+            <address>
+                <street>U Slavie</street>
+                <house_number>1540</house_number>
+                <postal_code>100 00</postal_code>
+            </address>
+        </stadium>
+        <founded>2000</founded>
+        <coach>Jindřich Trpišovský</coach>
+        <captain pid="4"/>
+        <players>
+            <player pid="4">
+                <first_name>Tomáš</first_name>
+                <last_name>Holeš</last_name>
+                <date_of_birth>1993-03-31</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>14</jersey_number>
+                <position>záložník</position>
+                <foot>pravá</foot>
+                <matches_count>195</matches_count>
+            </player>
+            <player pid="5">
+                <first_name>Jindřich</first_name>
+                <last_name>Staněk</last_name>
+                <date_of_birth>1991-05-11</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>1</jersey_number>
+                <position>brankář</position>
+                <foot>pravá</foot>
+                <matches_count>144</matches_count>
+            </player>
+            <player pid="6">
+                <first_name>Lukáš</first_name>
+                <last_name>Provod</last_name>
+                <date_of_birth>1992-01-14</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>17</jersey_number>
+                <position>záložník</position>
+                <foot>obě</foot>
+                <matches_count>221</matches_count>
+            </player>
+        </players>
+    </team>
+    <team tid="3">
+        <name>FC Viktoria Plzeň</name>
+        <logo>logos/plzen.png</logo>
+        <city>Plzeň</city>
+        <stadium>
+            <name>Doosan Arena</name>
+            <capacity>11700</capacity>
+            <address>
+                <street>Štruncovy sady</street>
+                <house_number>1</house_number>
+                <postal_code>301 12</postal_code>
+            </address>
+        </stadium>
+        <founded>1911</founded>
+        <coach>Martin Hyský</coach>
+        <captain pid="7"/>
+        <players>
+            <player pid="7">
+                <first_name>Lukáš</first_name>
+                <last_name>Červ</last_name>
+                <date_of_birth>1999-10-11</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>6</jersey_number>
+                <position>záložník</position>
+                <foot>pravá</foot>
+                <matches_count>221</matches_count>
+            </player>
+            <player pid="8">
+                <first_name>Matěj</first_name>
+                <last_name>Vydra</last_name>
+                <date_of_birth>1990-11-12</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>11</jersey_number>
+                <position>útočník</position>
+                <foot>levá</foot>
+                <matches_count>301</matches_count>
+            </player>
+            <player pid="9">
+                <first_name>Rafiu</first_name>
+                <last_name>Durosinmi</last_name>
+                <date_of_birth>2000-01-10</date_of_birth>
+                <nationality>Nigérie</nationality>
+                <jersey_number>12</jersey_number>
+                <position>útočník</position>
+                <foot>levá</foot>
+                <matches_count>43</matches_count>
+            </player>
+        </players>
+    </team>
+    <team tid="4">
+        <name>FC Hradec Králové</name>
+        <logo>logos/hradec.png</logo>
+        <city>Hradec Králové</city>
+        <stadium>
+            <name>Malšovická aréna</name>
+            <capacity>9300</capacity>
+            <address>
+                <street>Malšovická</street>
+                <postal_code>500 09</postal_code>
+            </address>
+        </stadium>
+        <founded>1905</founded>
+        <coach>David Horejš</coach>
+        <captain pid="11"/>
+        <players>
+            <player pid="10">
+                <first_name>Vladimír Darida</first_name>
+                <last_name>Červ</last_name>
+                <date_of_birth>1999-10-11</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>6</jersey_number>
+                <position>záložník</position>
+                <foot>pravá</foot>
+                <matches_count>221</matches_count>
+            </player>
+            <player pid="11">
+                <first_name>Adam</first_name>
+                <last_name>Vlkanova</last_name>
+                <date_of_birth>1990-11-12</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>11</jersey_number>
+                <position>útočník</position>
+                <foot>levá</foot>
+                <matches_count>301</matches_count>
+            </player>
+            <player pid="12">
+                <first_name>Adam</first_name>
+                <last_name>Zadražil</last_name>
+                <date_of_birth>2000-01-10</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>1</jersey_number>
+                <position>útočník</position>
+                <foot>pravá</foot>
+                <matches_count>43</matches_count>
+            </player>
+        </players>
+    </team>
+    <team tid="5">
+        <name>1. FC Slovácko</name>
+        <logo>logos/slovacko.png</logo>
+        <city>Uherské Hradiště</city>
+        <stadium>
+            <name>Městský fotbalový stadion Miroslava Valenty</name>
+            <capacity>8121</capacity>
+            <address>
+                <street>Stonky</street>
+                <postal_code>686 01</postal_code>
+            </address>
+        </stadium>
+        <founded>2000</founded>
+        <coach>Roman West</coach>
+        <captain pid="13"/>
+        <players>
+            <player pid="13">
+                <first_name>Michal</first_name>
+                <last_name>Kadlec</last_name>
+                <date_of_birth>2000-01-01</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>3</jersey_number>
+                <position>obránce</position>
+                <foot>levá</foot>
+                <matches_count>150</matches_count>
+            </player>
+            <player pid="14">
+                <first_name>Vlastimil</first_name>
+                <last_name>Daníček</last_name>
+                <date_of_birth>1993-05-02</date_of_birth>
+                <nationality>Česká republika</nationality>
+                <jersey_number>6</jersey_number>
+                <position>záložník</position>
+                <foot>pravá</foot>
+                <matches_count>180</matches_count>
+            </player>
+            <player pid="15">
+                <first_name>Rigino</first_name>
+                <last_name>Cicilia</last_name>
+                <date_of_birth>1991-12-21</date_of_birth>
+                <nationality>Curaçao</nationality>
+                <jersey_number>9</jersey_number>
+                <position>útočník</position>
+                <foot>pravá</foot>
+                <matches_count>75</matches_count>
+            </player>
+        </players>
+    </team>
+</league>
